@@ -12,7 +12,7 @@ This project focuses on analyzing employee data using SQL. The main objective is
 - GitHub
 
 ## Dataset Information
-The dataset contains 15 employee records with the following columns:
+The dataset contains 65 employee records with the following columns:
 
 - Emp_ID
 - Emp_Name
@@ -44,16 +44,17 @@ The project includes the following SQL analyses:
 
 ## Key Business Insights
 
-1. IT has the highest total salary of ₹2,00,000.
-2. IT has the highest average salary of ₹50,000.
-3. HR has the lowest average salary of ₹34,333.33.
-4. IT has the highest number of employees (4).
-5. Marketing has the lowest number of employees (2).
+1. IT has the highest total salary of ₹7,30,000.
+2. IT has the highest average salary of ₹52,142.86.
+3. HR has the lowest average salary of ₹36,461.54.
+4. IT has the highest number of employees (14).
+5. Marketing has the lowest number of employees (12).
+6. Marketing has the lowest total salary of ₹4,66,000.
 
 ## Analysis Summary
 
-- Total Employees: 15
-- Total Salary: ₹5,89,000
+- Total Employees: 65
+- Total Salary: ₹27,44,000
 - Number of Departments: 5
 
 ## Project Objective
