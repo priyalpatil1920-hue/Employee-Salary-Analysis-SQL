@@ -42,6 +42,20 @@ The project includes the following SQL analyses:
 14. City-wise maximum salary.
 15. Department-wise count of employees earning above ₹40,000.
 
+## Key Business Insights
+
+1. IT has the highest total salary of ₹2,00,000.
+2. IT has the highest average salary of ₹50,000.
+3. HR has the lowest average salary of ₹34,333.33.
+4. IT has the highest number of employees (4).
+5. Marketing has the lowest number of employees (2).
+
+## Analysis Summary
+
+- Total Employees: 15
+- Total Salary: ₹5,89,000
+- Number of Departments: 5
+
 ## Project Objective
 To practice SQL queries and understand how employee data can be used for business reporting and decision-making.
 
