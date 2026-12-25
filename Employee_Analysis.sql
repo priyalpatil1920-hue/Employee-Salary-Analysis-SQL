@@ -42,3 +42,81 @@ VALUES
 -- Verify Records
 
 SELECT * FROM Employees;
+
+-- =====================================
+-- EMPLOYEE DATA ANALYSIS
+-- =====================================
+
+-- Q1. Total Number of Employees
+SELECT COUNT(*) AS Total_Employees
+FROM Employees;
+
+-- Q2. Total Salary
+SELECT SUM(Salary) AS Total_Salary
+FROM Employees;
+
+-- Q3. Average Salary
+SELECT AVG(Salary) AS Average_Salary
+FROM Employees;
+
+-- Q4. Department-wise Total Salary
+SELECT Department, SUM(Salary) AS Total_Salary
+FROM Employees
+GROUP BY Department;
+
+-- Q5. Department-wise Average Salary
+SELECT Department, AVG(Salary) AS Average_Salary
+FROM Employees
+GROUP BY Department;
+
+-- Q6. Department-wise Employee Count
+SELECT Department, COUNT(*) AS Employee_Count
+FROM Employees
+GROUP BY Department;
+
+-- Q7. Highest Salary in Each Department
+SELECT Department, MAX(Salary) AS Maximum_Salary
+FROM Employees
+GROUP BY Department;
+
+-- Q8. Lowest Salary in Each Department
+SELECT Department, MIN(Salary) AS Minimum_Salary
+FROM Employees
+GROUP BY Department;
+
+-- Q9. Top 5 Highest Paid Employees
+SELECT Emp_Name, Department, Salary
+FROM Employees
+ORDER BY Salary DESC
+LIMIT 5;
+
+-- Q10. Employees from Mumbai
+SELECT Emp_ID, Emp_Name, Salary
+FROM Employees
+WHERE City = 'Mumbai';
+
+-- Q11. Employees Joined After 2022
+SELECT *
+FROM Employees
+WHERE Joining_Date > '2022-12-31';
+
+-- Q12. City-wise Employee Count
+SELECT City, COUNT(*) AS Employee_Count
+FROM Employees
+GROUP BY City;
+
+-- Q13. Gender-wise Employee Count
+SELECT Gender, COUNT(*) AS Employee_Count
+FROM Employees
+GROUP BY Gender;
+
+-- Q14. City-wise Maximum Salary
+SELECT City, MAX(Salary) AS Maximum_Salary
+FROM Employees
+GROUP BY City;
+
+-- Q15. Department-wise Employees with Salary Above 40000
+SELECT Department, COUNT(*) AS Employee_Count
+FROM Employees
+WHERE Salary > 40000
+GROUP BY Department;
